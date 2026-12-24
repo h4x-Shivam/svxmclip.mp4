@@ -1,0 +1,38 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+cookies.txt
+client_secret*.json
+
+# Runtime state & caches
+seen.json
+decisions.json
+publishing_history.json
+staged_posts/
+clip_cache/
+data/
+channels.txt
+
+# Generated media
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.tmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

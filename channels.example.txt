@@ -1,0 +1,5 @@
+# YouTube Channel IDs or search queries monitored by SupoClip (one per line)
+# Prefix a line with "search:" to auto-discover recent most-viewed recorded VODs.
+search:GTA VI live streams
+# Or monitor specific channels directly by Channel ID:
+# UCV6mNrW8CrmWtcxWfQXy11g
